@@ -1,6 +1,6 @@
 # Hi, I'm Mohamed 👋
 
-<a href="https://mohammed-al-qaffas-portfolio.vercel.app" target="_blank"><img align="right" width="280" src="https://mohammed-al-qaffas-portfolio.vercel.app/og-image.jpg" alt="Portfolio preview" /></a>
+<a href="https://mohammed-al-qaffas-portfolio.vercel.app" target="_blank"><img align="right" width="300" src="assets/portfolio-preview.png" alt="Portfolio preview" /></a>
 
 Full-Stack Developer | Building scalable web & mobile solutions
 Currently learning Full Stack Development through a 65-hour Udemy course & Set Up an App Dev Environment on Google Cloud
