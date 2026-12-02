@@ -11,6 +11,14 @@ Currently learning Full Stack Development through a 65-hour Udemy course & Set U
 
 💼 Recently completed (COOP) building production-ready platforms with integrated AI services and secure payment gateways.
 
+## 🌐 Portfolio
+
+<a href="https://mohammed-al-qaffas-portfolio.vercel.app" target="_blank">
+  <img src="https://mohammed-al-qaffas-portfolio.vercel.app/og-image.jpg" alt="Mohamed Al-Qaffas portfolio preview" width="640" />
+</a>
+
+**[→ Visit my portfolio](https://mohammed-al-qaffas-portfolio.vercel.app)**
+
 ## 🛠 Skills
 - Java, HTML, CSS, Javascript 
 - App Dev: andriod studio, Flutter (learning)
