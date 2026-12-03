@@ -16,15 +16,9 @@ Currently learning Full Stack Development through a 65-hour Udemy course & Set U
 🌐 **Portfolio:** [mohammed-al-qaffas-portfolio.vercel.app](https://mohammed-al-qaffas-portfolio.vercel.app)
 
 ## 🛠 Skills
-- Java, HTML, CSS, Javascript 
-- App Dev: andriod studio, Flutter (learning)
+- Java, HTML, CSS, Javascript, React
+- App Dev: Andriod studio, Flutter (learning)
 - Git & GitHub, VS Code
-- React (learning)
-
-## 🌱 Currently Learning
-- Full Stack Web Development ( Advanced JavaScript, Node.js, React) 
-- Flutter cross-platform mobile applications (Dart)
-
 
 | **Languages** | **Web & Tools** | 
 <br>
