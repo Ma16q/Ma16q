@@ -19,10 +19,26 @@ Currently learning Full Stack Development through a 65-hour Udemy course & Set U
 - Java, HTML, CSS, Javascript, React
 - App Dev: Andriod studio, Flutter (learning)
 - Git & GitHub, VS Code
+#### Tools I use
 
-| **Languages** | **Web & Tools** | 
-<br>
-<br>
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)   ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)   ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)   ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)    ![Gemini](https://img.shields.io/badge/Gemini_AI-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white)  
+![Java](https://img.shields.io/badge/Java-1c1917?style=flat-square&logo=openjdk)
+![Python](https://img.shields.io/badge/Python-1c1917?style=flat-square&logo=python)
+![TypeScript](https://img.shields.io/badge/TypeScript-1c1917?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-1c1917?style=flat-square&logo=javascript)
+![C++](https://img.shields.io/badge/C++-1c1917?style=flat-square&logo=cplusplus)
+![React](https://img.shields.io/badge/React-1c1917?style=flat-square&logo=react)
+![HTML](https://img.shields.io/badge/HTML-1c1917?style=flat-square&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-1c1917?style=flat-square&logo=css)
+![Android](https://img.shields.io/badge/Android-1c1917?style=flat-square&logo=android)
+![Flutter](https://img.shields.io/badge/Flutter-1c1917?style=flat-square&logo=flutter)
+![Flask](https://img.shields.io/badge/Flask-1c1917?style=flat-square&logo=flask)
+![PHP](https://img.shields.io/badge/PHP-1c1917?style=flat-square&logo=phpe)
+![MySQL](https://img.shields.io/badge/MySQL-1c1917?style=flat-square&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1c1917?style=flat-square&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-1c1917?style=flat-square&logo=mongodb)
+![Docker](https://img.shields.io/badge/Docker-1c1917?style=flat-square&logo=docker)
+![Git](https://img.shields.io/badge/Git-1c1917?style=flat-square&logo=git)
+![Gemini](https://img.shields.io/badge/Gemini_API-1c1917?style=flat-square&logo=googlegemini)
+![Blender](https://img.shields.io/badge/Blender-1c1917?style=flat-square&logo=blender)
 
 
