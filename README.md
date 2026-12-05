@@ -3,11 +3,11 @@
 <a href="https://mohammed-al-qaffas-portfolio.vercel.app" target="_blank"><img align="right" width="300" src="assets/portfolio-preview.png" alt="Portfolio preview" /></a>
 
 Full-Stack Developer | Building scalable web & mobile solutions
-Currently learning Full Stack Development through a 65-hour Udemy course & Set Up an App Dev Environment on Google Cloud
+Currently learning Full Stack Development and setting up an App Dev Environment on Google Cloud
 
 📱 Published Android Applications on Google Play.
 
-☁️ Exploring in Google Cloud Platform (GCP) App Development environment.
+☁️ Exploring Google Cloud Platform (GCP) for app development.
 
 🤖 Leveraging Prompt Engineering to optimize software performance.
 
@@ -16,8 +16,8 @@ Currently learning Full Stack Development through a 65-hour Udemy course & Set U
 🌐 **Portfolio:** [mohammed-al-qaffas-portfolio.vercel.app](https://mohammed-al-qaffas-portfolio.vercel.app)
 
 ## 🛠 Skills
-- Java, HTML, CSS, Javascript, React
-- App Dev: Andriod studio, Flutter (learning)
+- Java, HTML, CSS, JavaScript, React
+- App Dev: Android Studio, Flutter (learning)
 - Git & GitHub, VS Code
 #### Tools I use
 
