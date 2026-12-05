@@ -32,7 +32,7 @@ Currently learning Full Stack Development through a 65-hour Udemy course & Set U
 ![Android](https://img.shields.io/badge/Android-1c1917?style=flat-square&logo=android)
 ![Flutter](https://img.shields.io/badge/Flutter-1c1917?style=flat-square&logo=flutter)
 ![Flask](https://img.shields.io/badge/Flask-1c1917?style=flat-square&logo=flask)
-![PHP](https://img.shields.io/badge/PHP-1c1917?style=flat-square&logo=phpe)
+![PHP](https://img.shields.io/badge/PHP-1c1917?style=flat-square&logo=php)
 ![MySQL](https://img.shields.io/badge/MySQL-1c1917?style=flat-square&logo=mysql)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1c1917?style=flat-square&logo=postgresql)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1c1917?style=flat-square&logo=mongodb)
